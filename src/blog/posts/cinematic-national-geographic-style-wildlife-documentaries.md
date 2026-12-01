@@ -1,16 +1,36 @@
 ---
 title: "How to Create CINEMATIC National Geographic-Style Wildlife Documentaries (FREE Master Prompt)"
-description: "How to Create CINEMATIC National Geographic-Style Wildlife Documentaries with AI (FREE Master Prompt)"
+description: "Learn how to create cinematic National Geographic-style AI wildlife documentaries using a free master prompt, Google Flow, ElevenLabs, and CapCut."
 date: 2026-12-01
 youtubeId: -uQivSxxqbM
 youtubeTitle: "How to Create CINEMATIC National Geographic-Style Wildlife Documentaries (FREE Master Prompt)"
 category: Documentary
 autoImported: true
 promptDocId: 1Wc8SWPe67bDUjFLxOpDGTQoYdFsWPMeFHh9TWp_QJvc
-articleSource: description
-articleHash: 6773fcc8ee89
+articleSource: ai
+articleHash: 13e65acbfc98
 promptDocx: /assets/prompts/cinematic-national-geographic-style-wildlife-documentaries.docx
 promptPdf: /assets/prompts/cinematic-national-geographic-style-wildlife-documentaries.pdf
+tools:
+  - name: "Claude"
+    url: https://claude.ai
+    note: "Script & prompts"
+  - name: "Google Gemini"
+    url: https://gemini.google.com
+    note: "Images"
+  - name: "Google Flow"
+    url: https://labs.google/flow
+    note: "Video clips"
+  - name: "ElevenLabs"
+    url: https://elevenlabs.io
+    note: "Voiceover"
+  - name: "Suno"
+    url: https://suno.com
+    note: "Music"
+  - name: "CapCut"
+    url: https://www.capcut.com
+    note: "Editing"
+seoTitle: "AI Wildlife Documentaries: Free Master Prompt Guide"
 prompt: |-
   Wildlife Hunt Docu-Short — Master Prompt
   This doc turns one input, a predator, its prey and a location, into a complete wildlife hunt docu-short in a 4:5 frame, as a standalone video or a series, at the length you choose. It follows the "blue-chip wildlife film plus field-crew reactions" format: long-lens animal footage cut against a small crew in a safari vehicle filming it with a drone.
@@ -433,86 +453,86 @@ prompt: |-
   * Only your own logo, no real network branding
 ---
 
-How to Create CINEMATIC National Geographic-Style Wildlife Documentaries with AI (FREE Master Prompt)
+In this guide, you will learn how to create your own cinematic wildlife documentary in the style of National Geographic. Using a structured workflow and a master prompt, you can produce a complete natural history short featuring realistic animals, hunting sequences, and field crew reactions without needing a camera crew or expensive production gear.
 
-*The master prompt is in the box above. Copy it, or download it as Word, PDF or text.*
+Wildlife films continue to captivate audiences because of their natural tension, intimate visual storytelling, and dramatic pacing. By combining generative tools with established documentary editing techniques, you can recreate this classic look and feel right from your computer.
 
-Want to create cinematic wildlife documentaries featuring realistic animals, thrilling hunting scenes, professional presenters, and breathtaking drone shots without a camera crew or expensive equipment?
+## What you'll make
 
-In this tutorial, I'll show you how to create National Geographic-style wildlife documentaries using AI tools. The entire workflow, from planning your documentary and creating characters to generating cinematic video clips, narration, and background music, is guided by one detailed master prompt.
+* A 4:5 vertical wildlife documentary short running around two minutes in length.
+* Cinematic long-lens sequences of an African savanna predator tracking and hunting its prey.
+* Handheld reaction shots of a field crew and drone pilot operating from a safari vehicle.
+* A complete audio package including narration, multi-speaker dialogue, ambient sound design, and custom background music.
 
-For this demonstration, I'm creating a wildlife documentary featuring a female cheetah and her three cubs hunting a Thomson's gazelle in the African savanna.
+## What you need
 
-The presenter, wildlife crew, animals, drone shots, and cinematic footage are all AI-generated!
+* **Claude AI**: Used to plan your documentary, structure beats, and generate all image and animation prompts.
+* **Google Nano Banana**: Used to generate consistent character reference sheets, vehicle interiors, and cinematic first-frame images.
+* **Google Flow**: Used for image-to-video animation to bring your wildlife scenes and drone sequences to life.
+* **ElevenLabs**: Used to generate professional documentary voiceover and natural crew dialogue.
+* **Flow Music or Suno AI**: Used to compose suspense underscore, dramatic chase music, and ambient sound beds.
+* **CapCut**: Used to assemble your clips, sync dialogue and sound effects, apply captions, and export the finished video.
 
-What You'll Learn
+## Step-by-step
 
-- How to use the FREE AI Wildlife Documentary Master Prompt
-- How to plan cinematic wildlife documentaries using Claude AI
-- How to choose predators, prey, locations, and story outcomes
-- How to generate documentary scripts and scene breakdowns
-- How to create consistent AI characters using Nano Banana
-- How to generate wildlife presenter and crew reference images
-- How to create cinematic first-frame images for every scene
-- How to animate AI-generated images using Google Flow
-- How to generate realistic wildlife footage and animal movements
-- How to create cinematic drone shots and hunting sequences
-- How to generate professional documentary narration using ElevenLabs
-- How to create dialogue for multiple documentary crew members
-- How to generate background music using Flow Music or Suno AI
-- How to edit and combine everything using CapCut
+### Step 1: Plan your documentary with Claude AI
 
-AI Tools Used
+Begin by copying the master prompt displayed above your screen. Open Claude AI and paste the entire prompt into the chat window. Claude will act as your showrunner, director of photography, and editor.
 
-Claude AI – Documentary planning, scripts, character descriptions, scene breakdowns, and image/video prompts.
+Before generating anything, the model will ask you a series of setup questions one at a time. You will choose your format (standalone video or multi-episode series), target duration, clip lengths (8 or 10 seconds), and resolution (360p for testing or 720p for final output). You will also specify your predator, prey, location, time of day, and story outcome. Claude will then calculate the clip count, credit requirements, and output your complete production package.
 
-Nano Banana / Google Flow – Character reference sheets and cinematic first-frame images.
+### Step 2: Generate character and location references
 
-Google Flow – Image-to-video generation and wildlife animation.
+Take the reference prompts generated by Claude into Nano Banana. You need to establish consistent visuals before generating individual scenes. Create reference sheets showing front, three-quarter, and profile views on neutral backgrounds for your presenter, guide, drone pilot, vehicle interior, predator, and prey.
 
-ElevenLabs – Professional documentary narration and character dialogue.
+Having these reference sheets ready ensures that the faces of your crew members and the coat patterns of your animals remain identical throughout different angles and shots.
 
-Flow Music – Background music generation.
+### Step 3: Create first-frame scene images
 
-CapCut – Final editing, audio synchronization, and assembly.
+Follow the clip map generated by your master prompt. For the first shot of every sequence clip, generate a 4:5 still image in Nano Banana using the provided prompt and style suffix, attaching the corresponding reference sheets.
 
-Complete AI Wildlife Documentary Workflow
+These prompts specify camera focal lengths, eye-level framing, soft foreground grass, and shallow depth of field. Generate three or four variations for each setup and select the image with the cleanest anatomy and natural lighting. If an animal has minor flaws, use an edit prompt to fix specific limbs rather than generating completely new images.
 
-## The master prompt guides you through the entire production process
+### Step 4: Animate scenes with Google Flow
 
-1. Documentary Setup: Select your format, duration, resolution, predator, prey, and location.
-2. Character Creation: Generate presenters, guides, drone pilots, animals, and location reference sheets.
-3. Clip Planning: Create a complete scene-by-scene breakdown with first-frame image prompts.
-4. Image Generation: Generate cinematic wildlife images using character and location references.
-5. Video Generation: Animate each scene using Google Flow and detailed video prompts.
-6. Narration and Dialogue: Generate documentary narration and individual crew voices with ElevenLabs.
-7. Music Generation: Create cinematic background music to match your documentary.
-8. Final Editing: Combine all video clips, narration, dialogue, and music using the CapCut editing guide.
+Upload each approved first-frame image into Google Flow using the Omni 1.1 Flash model. Set your duration to match the plan (either 8 or 10 seconds per clip) and pick your preferred resolution.
 
-You can reuse the master prompt to create different types of wildlife documentaries featuring lions, elephants, and many other animals.
+Enter the second-by-second timeline prompt provided by Claude. These prompts describe precise camera pans, animal movement, and focus pulls across single continuous takes or multi-shot sequences. Keep animal movements linear across the frame to prevent visual distortion. If an animal appears to warp or lose form, shorten the described movement or regenerate from a cleaner still image.
 
-Note: The master prompt is free, but AI tools may have free-tier limits, daily credits, or subscription requirements. Generation quality and results may vary. The wildlife footage shown in this tutorial is AI-generated and does not depict a real animal encounter. This video is not affiliated with or endorsed by National Geographic.
+### Step 5: Record narration and crew dialogue in ElevenLabs
 
-If you enjoy AI filmmaking, wildlife documentaries, and creative AI tools, make sure to give this video a thumbs up and subscribe for more tutorials!
+Produce your audio tracks in ElevenLabs using the generated script. For the narrator, use standard Text to Speech with a calm, close-mic voice setting to give your project an authoritative natural history tone.
 
-## Chapters
+For the crew reactions, switch to Dialogue mode using Eleven v3. This allows the presenter, guide, and drone pilot to speak over one another with natural cadence and vocal tags like whispers or shouts. Export each spoken line as an individual audio clip so you can precisely place it along the visual timeline.
 
-- **00:00** Create National Geographic-Style Wildlife Documentaries with AI
-- **00:35** The Complete AI Wildlife Documentary Workflow
-- **01:05** Get the FREE Wildlife Documentary Master Prompt
-- **01:38** Choose Your Documentary Format and Duration
-- **02:15** Select Your Predator, Prey, and Story
-- **03:15** Generate Character and Location Reference Sheets
-- **04:05** Create AI Characters with Nano Banana
-- **06:05** Generate the Clip Map and First-Frame Prompts
-- **06:50** Create Cinematic Wildlife Scene Images
-- **09:20** Generate Google Flow Animation Prompts
-- **09:55** Animate Wildlife Scenes with Google Flow
-- **12:45** Generate the Remaining Wildlife Video Clips
-- **13:35** Fix and Regenerate Incorrect AI Scenes
-- **14:05** Create Documentary Narration with ElevenLabs
-- **14:55** Generate Dialogue for the Documentary Crew
-- **16:05** Create Cinematic Background Music
-- **16:40** Edit Everything Together in CapCut
-- **17:35** Watch the Final AI Wildlife Documentary
-- **18:50** Get the FREE Master Prompt and Final Thoughts
+### Step 6: Create the musical score and background sound
+
+Generate your musical score in sections using your chosen AI music tool. The master prompt breaks the soundtrack into three distinct cues: a minimal suspense bed for the stalking phase, a short orchestral riser to build anticipation, and an energetic chase cue with heavy percussion that resolves into silence.
+
+In addition to the score, generate an ambient savanna track featuring light wind, dry grass movement, and distant bird calls to run underneath your entire video.
+
+### Step 7: Assemble and edit in CapCut
+
+Open CapCut and set up a vertical 1080x1350 project at 25 frames per second. Arrange your video clips on the main track following the sequence map. Place hard cuts between scenes and use blurred whip transitions between major shifts.
+
+Lay down your ambient audio first, followed by the musical cues, dialogue tracks, and sound effects such as drone motors and running paws. Add speed adjustments where necessary, slowing down side-tracking chase shots to emphasize power and agility. Finally, generate centered, two-line captions in a clean sans-serif font, add your channel logo in the corner, and export your documentary.
+
+## Tips for better results
+
+* **Match your eyelines**: Always ensure your predator faces screen-right and your prey faces screen-left. When cut together, this visual opposition creates an immediate standoff dynamic.
+* **Control the depth of field**: Ensure your animal image prompts specify shallow depth of field, blurred foreground grass, and creamy backgrounds to replicate genuine telephoto lenses.
+* **Lower motion complexity**: If animals morph during animation, simplify the prompt by asking for subtle head lifts or slow steps instead of complex full-body turns.
+* **Balance your audio levels**: Keep spoken lines prominent at around -6 dB peak, drop the music to -18 dB under dialogue, and pull back the soundtrack to near silence when an animal freezes.
+
+## FAQ
+
+### Why do my animated animal legs sometimes look distorted?
+Generative video models can struggle with complex quadripedal running cycles. You can minimize distortion by starting with an image showing clean limb separation, describing straight forward motion, and keeping camera movements smooth.
+
+### Can I make documentaries about different animals using this workflow?
+You can adapt the workflow to any predator-prey relationship, such as lions hunting zebra or polar bears stalking seals. Simply enter your chosen species and environment during the initial setup in Claude.
+
+### What resolution should I choose when generating clips in Google Flow?
+Drafting your clips at 360p uses fewer generation credits and works well for checking timing and movement. Once you confirm your cuts work together, generate final clips at 720p for a crisp, detailed export.
+
+Watch the full video above to see each tool in action, and leave a comment below if you have any questions about the workflow.
