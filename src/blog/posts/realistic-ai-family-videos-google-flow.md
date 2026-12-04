@@ -1,16 +1,27 @@
 ---
 title: "How to Make Realistic AI Family Videos with Google Flow (FREE Master Prompt)"
-description: "How to Make Realistic AI Family Videos with Google Flow (FREE Master Prompt)"
+description: "Learn how to create realistic AI family videos using Google Flow and a free master prompt to build consistent characters and animated scenes."
 date: 2026-12-03
 youtubeId: 66TVACySbVY
 youtubeTitle: "How to Make Realistic AI Family Videos with Google Flow (FREE Master Prompt)"
 category: Tutorial
 autoImported: true
 promptDocId: 116eq_15WuoG8-SJ91uY7y_DP6pI0-It1ru78XRcaa4E
-articleSource: description
-articleHash: 464c2dd7e702
+articleSource: ai
+articleHash: ecd413522cef
 promptDocx: /assets/prompts/realistic-ai-family-videos-google-flow.docx
 promptPdf: /assets/prompts/realistic-ai-family-videos-google-flow.pdf
+tools:
+  - name: "Claude"
+    url: https://claude.ai
+    note: "Script & prompts"
+  - name: "Google Flow"
+    url: https://labs.google/flow
+    note: "Video clips"
+  - name: "CapCut"
+    url: https://www.capcut.com
+    note: "Editing"
+seoTitle: "AI Family Videos with Google Flow: Free Master Prompt"
 prompt: |-
   AI Family Shorts — Master Prompt (Google Flow)
   2 Dec 2026 ·
@@ -230,73 +241,68 @@ prompt: |-
   	None
 ---
 
-How to Make Realistic AI Family Videos with Google Flow (FREE Master Prompt)
+In this guide, you will learn how to create realistic AI family comedy videos using Google Flow and an AI assistant like Claude. By following a structured master prompt, you can design an original family, plan heartwarming or funny interactions, and generate complete video scenes without needing physical cameras or complex editing software.
 
-*The master prompt is in the box above. Copy it, or download it as Word, PDF or text.*
+Short family videos featuring relatable baby moments and playful parent interactions are widely shared on short-form platforms. Audiences connect quickly with simple, expressive stories, especially when the visual humor is clear enough to enjoy even with the sound turned off.
 
-Want to create realistic AI family videos featuring adorable babies, funny Mama vs Dada moments, and heartwarming family stories? In this tutorial, I'll show you how to create these videos using Google Flow, with the help of a detailed master prompt that guides the entire process.
+## What you'll make
 
-You don't need a camera, actors, or complicated animation software. You can create your characters, generate realistic first-frame images, and turn them into animated video scenes using Google Flow.
+* A short, realistic family comedy video formatted in 9:16 vertical aspect ratio for platforms like YouTube Shorts.
+* A consistent cast of original AI characters, including a baby, a mother, and a father.
+* Realistic first-frame scene images that establish the room setting, lighting, and key props.
+* Smooth animated video clips featuring natural baby expressions, voice lines, and parent reactions.
 
-For this demonstration, I'm creating a short family story called "Pancake Kisses", featuring a baby girl named Nora, her mother Elena, and her father Marcus.
+## What you need
 
-What You'll Learn
+* Claude AI (or ChatGPT / Gemini): Used to run the master prompt interview, plan your story, and generate your production prompts.
+* Google Flow: Used to create your saved character profiles, generate custom voices, create first-frame images, and animate your video scenes.
+* CapCut: An optional video editor used to combine your final clips, trim dead frames, and add background music.
 
-- How to use the FREE AI Family Video Master Prompt
-- How to plan realistic family stories using Claude AI
-- How to generate funny and heartwarming family story ideas
-- How to create realistic AI baby, mother, and father characters
-- How to maintain consistent character appearances
-- How to create custom character voices in Google Flow
-- How to generate realistic first-frame images for every scene
-- How to animate your characters using Google Flow
-- How to create realistic baby expressions and family interactions
-- How to generate vertical 9:16 AI videos for YouTube Shorts
-- How to create complete AI family stories with multiple scenes
-- How to generate thumbnail prompts and ideas for future episodes
+## Step-by-step
 
-AI Tools Used
+### Step 1: Run the master prompt interview
 
-Claude AI – Story planning, character descriptions, scene breakdowns, and image/video prompts.
+To start, copy the master prompt displayed directly above this article and paste it into Claude AI, ChatGPT, or Gemini. The prompt acts as your director by asking you thirteen specific questions one at a time. It covers your story concept, family members, the baby's signature accessory, clip lengths, and model settings. You can answer each question individually or type "defaults" to let the prompt pick the recommended setup.
 
-Google Flow – Realistic character creation, character voices, first-frame image generation, and video animation.
+### Step 2: Confirm your production plan
 
-CapCut – Optional final editing, combining clips, and adding background music.
+Once the questions are answered, the assistant presents a confirmation summary showing the story overview, cast descriptions, aspect ratio, and a scene-by-scene breakdown. It also includes an estimated credit cost for Google Flow. Review the plan to make sure the flow and pacing match what you want, then reply with "go" to unlock the prompts stage by stage.
 
-Complete AI Family Video Workflow
+### Step 3: Create your characters in Google Flow
 
-## The master prompt guides you through the entire process
+In Stage 1 of the production pack, you receive character sheets for each family member. Open Google Flow, navigate to the Characters section, and paste the provided descriptive text for the baby, mother, and father. This generates a photorealistic 3:4 reference portrait for each person. At this stage, you also assign a suitable voice to each character from Flow's voice library.
 
-1. Story Creation: Choose a family story idea, such as a jealousy moment, a baby's funny attitude, or a sweet Mama-versus-Dada situation.
-2. Family Setup: Create your original baby, mother, and father characters with detailed appearances and personalities.
-3. Character Creation: Generate realistic character reference images and assign voices using Google Flow.
-4. Scene Planning: Develop a complete story with an engaging opening, funny moments, and a heartwarming ending.
-5. First-Frame Images: Generate realistic images for every scene using your character references.
-6. AI Video Generation: Turn your first-frame images into animated videos using Google Flow.
-7. Final Touches: Follow the editing instructions, add background music, and create your thumbnail and next episode ideas.
+### Step 4: Generate first-frame images
 
-One of the best parts is that you can reuse the same family characters to create multiple episodes. Simply choose a new story idea and continue building your own realistic AI family video series!
+Move to Stage 2 in your assistant chat to get your first-frame image prompts. In Google Flow, open the image generator (Nano Banana) and attach your newly created character references. Paste the prompt for Scene 1 to create a high-detail image that establishes the home environment, outfits, and opening hook. For subsequent scenes, attach the Scene 1 image alongside your characters to ensure the room, lighting, and wardrobe remain uniform throughout the video.
 
-Note: The master prompt is free, but AI generation may use credits or require a subscription. Available models, features, and generation limits can vary. AI-generated results may also differ between generations.
+### Step 5: Animate your scenes with Google Flow
 
-If you enjoy realistic AI videos, AI storytelling, and creative AI tools, make sure to give this video a thumbs up and subscribe for more tutorials!
+Stage 3 provides the animation prompts for each scene. Open Google Flow Video and select your video model, such as Omni 1.1 Flash or Omni 1.2 Flash. Set your aspect ratio to 9:16 vertical and choose your clip length. Attach your saved characters and the scene's first-frame image as references, or use the image as your starting frame. Paste the animation prompt, which includes timed action beats and short dialogue lines, then generate the clip.
 
-## Chapters
+### Step 6: Assemble your video in CapCut
 
-- **00:00** Create Realistic AI Family Videos with Google Flow
-- **00:32** Get the FREE AI Family Video Master Prompt
-- **01:05** Plan Your Family Story with Claude AI
-- **01:48** Create Your Baby, Mama, and Dada Characters
-- **02:35** Choose Character Appearance, Video Length, and Style
-- **03:45** Build Your Complete Family Story
-- **04:35** Generate Realistic AI Character Images
-- **05:20** Create Characters with Google Flow
-- **06:15** Give Your AI Characters Custom Voices
-- **07:05** Generate Realistic First-Frame Images
-- **08:15** Create Your Family Video Scenes
-- **09:05** Animate Your Characters with Google Flow
-- **10:20** Preview Your AI Family Video Clips
-- **11:15** Final Editing and Stitching Instructions
-- **12:05** Generate Your Thumbnail and Next Episode Idea
-- **12:45** Watch the Final AI Family Video
-- **15:05** Get the FREE Master Prompt and Final Thoughts
+Bring your generated video clips into CapCut for assembly. Place them in sequential order on the timeline and trim any still frames or unnatural motion from the very start or end of each clip. Add a gentle, lighthearted background music track that complements the story, ensuring it stays quiet beneath the baby's vocal reactions. You can also use the thumbnail prompts and title ideas generated in Stage 4 to package your video for upload.
+
+## Tips for better results
+
+* Present the hook immediately: Ensure the main prop or source of conflict—such as a piece of food, a toy, or a parent leaning in for a kiss—is clearly visible in the very first frame of the video.
+* Keep dialogue short: Give the baby brief lines of one to four words with simple pronunciation. Short phrases minimize lip-sync issues and keep the story accessible to international audiences.
+* Use a signature accessory: Giving your baby a distinct visual detail, such as a large bow headband or a specific plush toy, helps viewers immediately recognize your character across different episodes.
+* Test drafts in 360p: Generating test clips at 360p resolution uses roughly one-third of the credits required for 720p. You can test your animation timing at 360p and reserve 720p for your final generations.
+
+## FAQ
+
+### Do all generations in Google Flow cost credits?
+
+Creating characters and generating first-frame images in Google Flow cost zero credits. Only the video animation step consumes credits, depending on the model, clip duration, and chosen resolution.
+
+### How do I keep character faces consistent across different scenes?
+
+Save each family member in Google Flow's Characters section and attach them as reference assets whenever you generate images or video clips. Adding the first scene's image as an additional reference in later scenes will also help preserve consistent clothing and lighting.
+
+### What is the difference between Omni 1.1 Flash and Omni 1.2 Flash?
+
+Omni 1.1 Flash generates clips at set intervals of 4, 6, 8, or 10 seconds, while Omni 1.2 Flash allows custom lengths between 3 and 15 seconds. If Omni 1.1 Flash is unavailable, Omni 1.2 Flash serves as the primary default video model.
+
+Watch the full video above to see each step demonstrated on screen, and leave a comment if you have questions while setting up your own family story.
