@@ -1,6 +1,6 @@
 # NumenAI Studio website
 
-Landing page + master prompt blog, built with Eleventy. Free to host on Netlify.
+Landing page + master prompt blog, built with Eleventy. Hosted free on Cloudflare Pages (numenaistudio.pages.dev).
 
 ## Run it on your computer
 ```
@@ -52,9 +52,9 @@ upgraded automatically on a later run. Articles you edit yourself are never repl
 ## Settings
 `src/_data/site.json`: site name, domain, YouTube link, email, and `adsenseClient` (paste your `ca-pub-…` ID once AdSense approves you).
 
-## Go live (one-time)
-1. Put this folder in a GitHub repo.
-2. Netlify → Add new site → Import from GitHub (build settings come from `netlify.toml`).
-3. Connect your domain in Netlify.
-4. Dashboard login: in `src/admin/config.yml` set `repo:` to your GitHub repo, and enable GitHub OAuth in Netlify (Site configuration → Access & security → OAuth).
-5. Newsletter: signups arrive in Netlify → Forms. You can switch to Beehiiv/ConvertKit later.
+## Hosting (Cloudflare Pages)
+- Cloudflare → Workers & Pages → `numenaistudio` builds every push to `main` (`npm run build`, output `_site`, `NODE_VERSION=22`).
+- Dashboard login (`/admin`): GitHub OAuth app "NumenAI Studio Admin" (callback `https://numenaistudio.pages.dev/api/callback`).
+  The login code is in `functions/api/`; Cloudflare needs the variables `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET` (secret).
+- Contact form and newsletter: sent by Web3Forms (`web3formsKey` in `src/_data/site.json`) to your inbox.
+- `netlify.toml` only redirects the old numenaistudio.netlify.app address to the new one.
