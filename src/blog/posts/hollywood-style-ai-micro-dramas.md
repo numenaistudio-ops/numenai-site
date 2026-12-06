@@ -564,7 +564,7 @@ The best part? You don't have to write the screenplay, plan every scene, or manu
 
 ## Get the complete AI micro drama master prompt
 
-<https://numenaistudio.netlify.app/>
+<https://numenaistudio.pages.dev/>
 
 For this demonstration, I'm creating an original short drama called "The Last Signature", a family inheritance story featuring four characters: Claire Whitman, Ryan Whitman, Rosa Delgado, and Daniel Brooks.
 
@@ -637,7 +637,7 @@ I'm also building a website where you can access the Master Prompts from my tuto
 
 ## Visit the website
 
-<https://numenaistudio.netlify.app/>
+<https://numenaistudio.pages.dev/>
 
 Like the video and subscribe for more AI filmmaking tutorials, AI automation workflows, and powerful Master Prompts.
 
