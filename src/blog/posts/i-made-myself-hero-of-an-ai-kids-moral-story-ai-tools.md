@@ -1,16 +1,30 @@
 ---
 title: "I Made Myself the Hero of an AI Kids Moral Story with FREE AI Tools!"
-description: "I Made Myself the Hero of an AI Kids Moral Story with FREE AI Tools!"
+description: "Learn how to turn your photo into an animated character and make a complete AI kids moral story using Google Flow, Claude AI, ElevenLabs, and CapCut."
 date: 2026-12-07
 youtubeId: kRMCGvaKl0E
 youtubeTitle: "I Made Myself the Hero of an AI Kids Moral Story with FREE AI Tools!"
 category: Kids
 autoImported: true
 promptDocId: 1leaYG9BuZrdpvSEMFWSLomkW04r4-nb4ngKlpkM1KTk
-articleSource: description
-articleHash: 8199ecc6e30d
+articleSource: ai
+articleHash: 8f1070bdea8d
 promptDocx: /assets/prompts/i-made-myself-hero-of-an-ai-kids-moral-story-ai-tools.docx
 promptPdf: /assets/prompts/i-made-myself-hero-of-an-ai-kids-moral-story-ai-tools.pdf
+tools:
+  - name: "Claude"
+    url: https://claude.ai
+    note: "Script & prompts"
+  - name: "Google Flow"
+    url: https://labs.google/flow
+    note: "Video clips"
+  - name: "ElevenLabs"
+    url: https://elevenlabs.io
+    note: "Voiceover"
+  - name: "CapCut"
+    url: https://www.capcut.com
+    note: "Editing"
+seoTitle: "AI Kids Moral Story: Create Animated Videos for Free"
 prompt: |-
   Master Prompt: AI Kids Moral Story (Free Tools)
   7 Dec 2026 · 
@@ -164,84 +178,85 @@ prompt: |-
   	Resolution: 720p costs 3x the credits of 360p. Make the demo at 360p and upscale the final edit.
 ---
 
-I Made Myself the Hero of an AI Kids Moral Story with FREE AI Tools!
+You can turn yourself into an animated character and produce a complete children's story with a clear life lesson. Using free AI tools and a structured prompt, you can plan your narrative, design your cast, animate every scene, and assemble a finished video without drawing or manual 3D modeling.
 
-*The master prompt is in the box above. Copy it, or download it as Word, PDF or text.*
+Short animated moral stories are popular with families and younger audiences because they pair gentle visuals with relatable messages. This guide walks you through the entire workflow, from setting up your project to generating voiceover narration and putting the final cut together.
 
-What if you could turn yourself into an animated character and create your own children's story with a meaningful life lesson?
+## What you'll make
 
-In this tutorial, I'll show you how to create a complete AI-animated kids story using Google Flow, Claude AI, ElevenLabs, and CapCut. You don't need to draw characters, animate scenes manually, or have professional animation skills.
+- An original 3D-styled animated video featuring a custom character modeled after your own photo.
+- A complete children's story built around a practical moral lesson, such as honesty and making amends.
+- Consistent character sheets and matching first-frame scene images for visual continuity.
+- Smoothly animated clips combined with warm narrator audio and fitting background music.
 
-For this demonstration, I turned myself into the main character, a little boy with glasses and a red cap, and created a heartwarming story about friendship, honesty, and admitting your mistakes.
+## What you need
 
-The master prompt does most of the creative planning for you, including the story, characters, dialogue, poem, scene breakdowns, image prompts, video prompts, narration, and background music.
+- Claude AI: Plans the story structure, generates moral concepts, writes the rhyming narration, and formats image and animation prompts.
+- Google Flow: Creates character reference sheets and first-frame images using the Nano Banana model, and animates scenes with the Omni 1.2 Flash model.
+- ElevenLabs: Generates the gentle, warm voiceover narration for the story.
+- Google Flow Music: Produces background music that matches the emotional tone of the video.
+- CapCut: Edits the animated clips, aligns narration timing, layers background audio, and exports the final video.
 
-What You'll Learn
+## Step-by-step
 
-- How to use the FREE AI Kids Story Master Prompt
-- How to turn your own photo into an animated character
-- How to plan children's stories using Claude AI
-- How to generate meaningful moral story ideas
-- How to create consistent AI characters with Google Flow
-- How to design adorable animal characters
-- How to create first-frame images for every scene
-- How to maintain character and scene consistency using reference images
-- How to animate images using Google Flow
-- How to create a complete animated story with multiple scenes
-- How to generate warm storyteller narration with ElevenLabs
-- How to create background music using Google Flow Music
-- How to edit and combine everything in CapCut
+### Step 1: Plan Your Story with Claude AI
 
-AI Tools Used
+Start by copying the master prompt found directly above this guide. Open Claude AI, start a new chat, paste the prompt, and attach a clear, front-facing reference photo of yourself.
 
-Claude AI – Story planning, moral lessons, character descriptions, poems, scripts, and image/video prompts.
+The prompt instructs the AI to pause and ask you nine setup questions before generating any assets. You will choose your video duration (such as 30, 60, or 90 seconds), individual clip lengths (5, 8, or 10 seconds), and animation resolution (360p or 720p). You will also specify the moral lesson, your key physical traits (like glasses or hair), character age, setting, target audience age, and any side characters. Once you submit your answers, the assistant calculates clip counts, plans seven narrative beats, writes a rhyming poem, and provides ready-to-use prompts for every subsequent step.
 
-Google Flow – Character creation, first-frame images, and AI video animation.
+### Step 2: Generate Character Sheets in Google Flow
 
-ElevenLabs – Warm storyteller narration and voice generation.
+Take the character sheet prompts generated in the previous step and head over to Google Flow. Using the Nano Banana model, generate your main character sheet. The prompt directs the system to transform your photo into an original stylized 3D animated character on a plain grey background, showing front, side, three-quarter, and back angles alongside different facial expressions.
 
-Google Flow Music – Background music generation.
+Generate separate sheets for any animal or secondary characters, such as the little goat Pip or the tortoise Old Moss used in the demonstration. Download these sheets and save them inside your project space. You will attach them as reference images during the scene generation stage to keep character appearances identical across shots.
 
-CapCut – Final editing, clip arrangement, and audio synchronization.
+### Step 3: Create First-Frame Images for Every Scene
 
-The Complete AI Kids Story Workflow
+Proceed to the first-frame image prompts created by the master prompt. Each prompt includes specific character tags, character poses, camera framing (wide, medium, or close-up), environmental details, lighting, and a locked style block describing a cozy 3D animated look.
 
-## The master prompt guides you through the entire creation process
+In Google Flow, attach the relevant character reference sheets to the prompt box and generate your starting frame for Clip 1. Review the generated image to ensure the environment, clothing, and props align with the scene description. Repeat this process for each clip in your outline, checking that objects and character positions remain consistent from one shot to the next.
 
-1. Story Planning: Choose your video duration, clip lengths, animation resolution, moral lesson, and story setting.
-2. Character Creation: Turn your own photo into an animated character and design additional characters using reference images.
-3. Story Development: Generate a complete children's story with a meaningful lesson, dialogue, and a rhyming poem.
-4. Scene Planning: Break the story into individual clips with detailed image and animation prompts.
-5. First-Frame Images: Generate consistent images for every scene using character reference sheets.
-6. AI Animation: Animate your first-frame images using Google Flow's Frames workflow.
-7. Narration: Generate a warm storyteller voiceover using ElevenLabs.
-8. Background Music: Create music that matches the mood of your animated story using Google Flow Music.
-9. Final Editing: Combine the scenes, narration, and music using the CapCut editing guide.
+### Step 4: Animate Your Scenes with Google Flow
 
-For this demonstration, the story features Kai, his little goat Pip, and an elderly tortoise named Old Moss. When Kai accidentally damages Old Moss's carefully built shell arrangement, he has to decide whether to hide his mistake or take responsibility and fix it.
+Once all your first-frame images are ready, switch to the Omni 1.2 Flash model in Google Flow to animate each still. The master prompt supplies tailored animation instructions for every clip, defining simple actions, subtle environmental movement like floating particles or gentle breezes, and smooth camera shifts.
 
-The lesson: When you make a mistake, don't hide or pretend. Say sorry, make things right, and take care of your friendships.
+Paste the animation prompt corresponding to each scene, set the clip duration to your chosen timing (such as 8 seconds), and render the video. The animation settings specify that characters do not speak on screen and have no lip movement, which keeps the visual output clean and avoids distortion.
 
-Note: The master prompt is free to use. AI tools may have free-tier limits, daily credits, or subscription requirements, and availability can change. Generation results may also vary.
+### Step 5: Generate Storyteller Voiceover in ElevenLabs
 
-If you enjoy AI animation, children's storytelling, and creative AI tools, give this video a thumbs up and subscribe for more tutorials!
+Open ElevenLabs to create the narration track. Copy the complete voiceover script provided in Output F of your master prompt results. The text is structured in rhyming couplets matched to your clip durations, keeping a steady pacing of about 2.5 words per second.
 
-## Chapters
+Select a warm, gentle voice suited for children's storytelling. Paste the script into the voice generator, ensuring the short pauses between lines are preserved. Listen through the audio to confirm the tone remains calm and clear, with slight emphasis on fun sound words and a softer pace on the concluding moral.
 
-- **00:00** Create Animated Kids Stories with AI for FREE
-- **00:40** Get the FREE AI Kids Story Master Prompt
-- **01:15** Plan Your Story with Claude AI
-- **02:15** Turn Yourself into an Animated Character
-- **03:15** Choose Your Moral Lesson and Story Setting
-- **04:25** Generate the Complete Kids Story and Poem
-- **05:25** Create Your Characters with Google Flow
-- **06:40** Generate Consistent Character Reference Images
-- **07:35** Create First-Frame Images for Every Scene
-- **09:15** Generate the Remaining Scene Images
-- **10:20** Animate Your Story with Google Flow
-- **11:15** Generate AI Animation Clips Using Frames
-- **12:45** Create Storyteller Narration with ElevenLabs
-- **14:05** Generate Background Music with Google Flow Music
-- **14:55** Get the Complete CapCut Editing Guide
-- **15:35** Watch the Final Animated Kids Story
-- **17:50** Get the Master Prompt and Final Thoughts
+### Step 6: Generate Background Music with Google Flow Music
+
+Every children's story benefits from a soft musical bed that complements the narrator without overpowering the voice. In Google Flow Music, use the suggested mood description and keywords from your prompt output to generate an acoustic, family-friendly background track.
+
+Listen to the generated track alongside a sample of your voiceover to verify that the tempo and mood align with the unfolding story.
+
+### Step 7: Assemble and Edit in CapCut
+
+Import your animated clips, voiceover track, and background music into CapCut. Arrange the video clips on the primary timeline according to the clip order in your edit plan.
+
+Place the ElevenLabs narration track directly below the video clips, adjusting clip cuts or speeds slightly so scene transitions line up naturally with pauses between rhyming couplets. Add your background music on a separate audio track, lower its volume so the narration stays easy to understand, and trim the project ends. If you initially rendered your scenes at 360p to conserve credits, run the exported video through a free upscaler to bring the final resolution up to 720p or 1080p.
+
+## Tips for better results
+
+- Save credits by drafting in 360p: Generating clips at 720p consumes three times the credits of 360p. Create your initial draft at 360p, then upscale your final edited export.
+- Always attach character sheets: When generating first-frame images, consistently attach your character reference sheets to keep hair, clothing, and facial features stable across all scenes.
+- Keep animations subtle: Choose one camera motion per clip (such as a slow pan or gentle push-in) and limit character actions to simple movements to avoid visual glitches.
+- Respect narration timing: Aim for approximately 2.5 words per second in your narration lines so your voiceover leaves comfortable breathing room within each clip.
+
+## FAQ
+
+### Do the characters speak on screen?
+No, characters do not have dialogue or mouth movements in this workflow. A gentle narrator delivers the entire story through voiceover, which prevents visual animation errors.
+
+### Which animation resolution should I choose?
+Selecting 360p is recommended for initial drafts because 720p uses three times as many credits. You can upscale your finished project to high definition after editing in CapCut.
+
+### Can I turn an adult photo into a kid character?
+Yes, the setup questionnaire lets you choose whether your animated character appears as your current age or as a younger, kid version of yourself while keeping your identifiable features.
+
+Watch the full video above to see each step demonstrated on screen, and leave a comment below with your thoughts or questions.
