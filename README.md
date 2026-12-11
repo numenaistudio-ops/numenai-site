@@ -1,6 +1,6 @@
 # NumenAI Studio website
 
-Landing page + master prompt blog, built with Eleventy. Hosted free on Cloudflare Pages (numenaistudio.pages.dev).
+Landing page + master prompt blog, built with Eleventy. Hosted free on Cloudflare Pages at https://numenaistudio.com (domain bought on Hostinger, DNS on Cloudflare).
 
 ## Run it on your computer
 ```
@@ -54,7 +54,8 @@ upgraded automatically on a later run. Articles you edit yourself are never repl
 
 ## Hosting (Cloudflare Pages)
 - Cloudflare → Workers & Pages → `numenaistudio` builds every push to `main` (`npm run build`, output `_site`, `NODE_VERSION=22`).
-- Dashboard login (`/admin`): GitHub OAuth app "NumenAI Studio Admin" (callback `https://numenaistudio.pages.dev/api/callback`).
+- Dashboard login (`/admin`): GitHub OAuth app "NumenAI Studio Admin" (callback `https://numenaistudio.com/api/callback`).
   The login code is in `functions/api/`; Cloudflare needs the variables `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET` (secret).
 - Contact form and newsletter: sent by Web3Forms (`web3formsKey` in `src/_data/site.json`) to your inbox.
-- `netlify.toml` only redirects the old numenaistudio.netlify.app address to the new one.
+- `netlify.toml` only redirects the old numenaistudio.netlify.app address to numenaistudio.com.
+- numenaistudio.pages.dev and www.numenaistudio.com redirect to numenaistudio.com (Cloudflare Bulk Redirects).

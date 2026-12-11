@@ -8,6 +8,6 @@
 # The site moved to Cloudflare Pages. Send every old address to the same page there.
 [[redirects]]
   from = "/*"
-  to = "https://numenaistudio.pages.dev/:splat"
+  to = "https://numenaistudio.com/:splat"
   status = 301
   force = true

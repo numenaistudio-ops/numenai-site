@@ -6,12 +6,12 @@ backend:
   repo: numenaistudio-ops/numenai-site
   branch: main
   # GitHub login runs on Cloudflare (functions/api/auth.js and callback.js)
-  base_url: https://numenaistudio.pages.dev
+  base_url: https://numenaistudio.com
   auth_endpoint: api/auth
 
 local_backend: true
 
-site_url: https://numenaistudio.pages.dev
+site_url: https://numenaistudio.com
 logo_url: /assets/img/favicon.svg
 media_folder: src/assets/img/uploads
 public_folder: /assets/img/uploads
