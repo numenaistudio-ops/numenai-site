@@ -4,7 +4,7 @@ description: "CREATE HOLLYWOOD-STYLE AI MICRO DRAMAS WITH ONE MASTER PROMPT!"
 date: 2026-11-17
 youtubeId: Z9QwWUUpqTk
 youtubeTitle: "How to Create HOLLYWOOD-Style AI Micro Dramas FREE (1 MASTER PROMPT)"
-category: Tutorial
+category: Drama
 autoImported: true
 promptDocId: 1tLeXUgYIiRXh175JZX-X2betv_43KnAP9wg6rJn1iL4
 articleSource: description

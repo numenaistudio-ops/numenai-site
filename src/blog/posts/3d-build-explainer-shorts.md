@@ -4,7 +4,7 @@ description: "Learn how to make viral 3D build explainer shorts for free using a
 date: 2026-12-17
 youtubeId: rejvrAyBGc4
 youtubeTitle: "How to Make VIRAL 3D Build Explainer Shorts for FREE (1 Master Prompt)"
-category: Tutorial
+category: Documentary
 seoTitle: "Free 3D Build Explainer Shorts: Master Prompt Guide"
 autoImported: true
 promptDocId: 1fejkqTGio4f8e_h6oyccSAuSKPOZPO54M_cjG8IKgGk

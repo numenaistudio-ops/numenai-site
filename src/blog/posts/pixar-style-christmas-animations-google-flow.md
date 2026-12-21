@@ -4,7 +4,7 @@ description: "Learn how to create 3D Pixar-style Christmas animations using Goog
 date: 2026-12-04
 youtubeId: RtemhBFERhQ
 youtubeTitle: "How to Create PIXAR-Style Christmas Animations with Google Flow (FREE Master Prompt)"
-category: Cartoon
+category: 3D Animation
 autoImported: true
 promptDocId: 1TGkDRSyMnB94MQseMw82N7KQFdhOW4oC-7IZp3Pf__c
 articleSource: ai

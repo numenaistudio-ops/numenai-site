@@ -117,6 +117,7 @@ const KNOWN_TOOLS = [
   [/^eleven ?labs/i, "ElevenLabs", "https://elevenlabs.io", "Voiceover"],
   [/^suno/i, "Suno", "https://suno.com", "Music"],
   [/^cap ?cut/i, "CapCut", "https://www.capcut.com", "Editing"],
+  [/^(any )?(simple )?video edit(or|ing)/i, "CapCut", "https://www.capcut.com", "Editing"],
   [/filmora/i, "Wondershare Filmora", "https://filmora.wondershare.com", "Editing"],
   [/^kling/i, "Kling", "https://klingai.com", "Video clips"],
   [/^veo/i, "Veo", "https://deepmind.google/models/veo/", "Video clips"],

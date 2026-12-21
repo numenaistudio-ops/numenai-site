@@ -51,11 +51,15 @@ const filesExist = (slug) => Object.keys(FORMATS).every((ext) => fs.existsSync(p
 const guessCategory = (t) => {
   t = t.toLowerCase();
   if (/stick ?man/.test(t)) return "Stickman";
-  if (/documentar/.test(t)) return "Documentary";
+  if (/islam/.test(t)) return "Islamic Stories";
+  if (/documentar|explainer/.test(t)) return "Documentary";
+  if (/asmr/.test(t)) return "ASMR";
   if (/nursery|kids|cocomelon|baby song/.test(t)) return "Kids";
   if (/\bads?\b|ugc|product/.test(t)) return "Ads";
   if (/music video|song/.test(t)) return "Music Video";
-  if (/cartoon|anim/.test(t)) return "Cartoon";
+  if (/drama|family video/.test(t)) return "Drama";
+  if (/cartoon/.test(t)) return "Cartoon";
+  if (/\b3d\b|roblox|anim/.test(t)) return "3D Animation";
   return "Tutorial";
 };
 const slugify = (t) =>

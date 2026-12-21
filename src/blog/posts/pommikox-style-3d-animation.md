@@ -4,7 +4,7 @@ description: "Learn how to create Pommikox style 3D animal animations for free u
 date: 2026-12-19
 youtubeId: ECL4FAWSCPU
 youtubeTitle: "How to Make Viral Pommikox Style 3D Animation for FREE (Google Flow Tutorial)"
-category: Cartoon
+category: 3D Animation
 seoTitle: "Pommikox Style 3D Animation: Free Google Flow Guide"
 autoImported: true
 promptDocId: 1DRbRXg9jcrWnGovTdhkkIaLiHSY6B3lIG4_unLHvt5I

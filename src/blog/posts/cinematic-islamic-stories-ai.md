@@ -4,7 +4,7 @@ description: "Learn how to create emotional 3D cinematic Islamic stories using a
 date: 2026-11-15
 youtubeId: 0lP297NUqfQ
 youtubeTitle: "How to Create CINEMATIC Islamic Stories with AI FREE (1 MASTER PROMPT)"
-category: Tutorial
+category: Islamic Stories
 seoTitle: "AI Cinematic Islamic Stories with One Master Prompt Free"
 autoImported: true
 promptDocId: 1RDIW52tah8QN2leLIZs-KS2DSiizfOWy-ky9A1gifbk

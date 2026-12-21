@@ -4,7 +4,7 @@ description: "Learn how to make consistent AI dessert drama videos using Claude,
 date: 2026-11-22
 youtubeId: TitZYPV7j14
 youtubeTitle: "How to Make VIRAL AI Dessert Drama Videos (FREE Master Prompt)"
-category: Tutorial
+category: Drama
 seoTitle: "AI Dessert Drama Videos: Free Master Prompt Guide"
 autoImported: true
 promptDocId: 10gtWnH3HrSr-noRiuELtk91z1lGTuY3AzWQ9bSKu91k

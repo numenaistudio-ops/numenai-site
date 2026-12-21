@@ -4,10 +4,25 @@
     "description": "Free master prompts for making AI cartoon videos with consistent characters: family comedies, retro animal cartoons and animated stories.",
     "intro": "Animated cartoon shorts are some of the most shared AI videos on YouTube Shorts, TikTok and Reels. Each master prompt below plans the whole video for you, from the story and characters to scene-by-scene image and video prompts, so your characters look the same in every shot."
   },
+  "3D Animation": {
+    "title": "Free AI 3D Animation Video Master Prompts",
+    "description": "Free master prompts for viral 3D animated shorts made with AI: Pixar-like animals, Roblox-style stories and more, with Google Flow.",
+    "intro": "3D animated shorts are some of the fastest-growing AI videos on YouTube. These master prompts plan the whole short for you, from the story and characters to every scene, so your 3D characters stay consistent from shot to shot."
+  },
   "Kids": {
     "title": "Free AI Nursery Rhyme & Kids Video Prompts",
     "description": "Free master prompts for creating colourful AI nursery rhyme and kids' videos: songs, characters and scenes, made with free AI tools.",
     "intro": "Kids' songs and nursery rhymes are a huge category on YouTube. These master prompts help you write simple sing-along lyrics, design friendly characters and plan every scene of a bright, child-friendly video."
+  },
+  "Drama": {
+    "title": "Free AI Drama & Micro Drama Video Master Prompts",
+    "description": "Free master prompts for AI micro dramas, family stories and character dramas: scripts, consistent characters and scene-by-scene prompts.",
+    "intro": "Short dramas with cliffhangers keep viewers watching episode after episode. These master prompts write the story, design consistent characters and plan every scene for AI micro dramas, family stories and character-led dramas."
+  },
+  "Islamic Stories": {
+    "title": "Free AI Islamic Story Video Master Prompts",
+    "description": "Free master prompts for creating cinematic and 3D Islamic story videos with AI: respectful storytelling, scripts and scene-by-scene prompts.",
+    "intro": "Islamic story channels attract loyal, engaged audiences. These master prompts help you plan respectful, emotional stories and turn them into cinematic or 3D animated episodes with consistent characters."
   },
   "Documentary": {
     "title": "Free AI Documentary Video Master Prompts",
@@ -18,6 +33,11 @@
     "title": "Free AI Stickman Animation Master Prompts",
     "description": "Free master prompts for making stickman animation and stickman survival story videos with AI, step by step.",
     "intro": "Stickman videos are simple to make and easy to binge. These master prompts write the scenario, narration and every scene prompt for stickman animations and \"what would you do\" survival stories."
+  },
+  "ASMR": {
+    "title": "Free AI ASMR Video Master Prompts",
+    "description": "Free master prompts for hands-only AI ASMR videos like cooking and dessert shorts, planned scene by scene for Google Flow.",
+    "intro": "Satisfying hands-only ASMR shorts are easy to binge and need no voiceover. These master prompts plan the recipe or idea, every close-up shot and the sound design for AI ASMR videos."
   },
   "Ads": {
     "title": "Free AI Ad & UGC Video Master Prompts",

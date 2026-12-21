@@ -35,7 +35,7 @@ collections:
       - label: Category
         name: category
         widget: select
-        options: [Cartoon, Kids, Documentary, Stickman, Ads, Music Video, Tutorial]
+        options: [Cartoon, 3D Animation, Kids, Drama, Islamic Stories, Documentary, Stickman, ASMR, Ads, Music Video, Tutorial]
       - { label: "Custom thumbnail (optional, otherwise YouTube thumbnail)", name: thumbnail, widget: image, required: false }
       - { label: Prompt box title, name: promptTitle, widget: string, required: false, default: "The Master Prompt" }
       - { label: Master prompt, name: prompt, widget: text }

@@ -4,7 +4,7 @@ description: "Learn how to create realistic AI family videos using Google Flow a
 date: 2026-12-03
 youtubeId: 66TVACySbVY
 youtubeTitle: "How to Make Realistic AI Family Videos with Google Flow (FREE Master Prompt)"
-category: Tutorial
+category: Drama
 autoImported: true
 promptDocId: 116eq_15WuoG8-SJ91uY7y_DP6pI0-It1ru78XRcaa4E
 articleSource: ai

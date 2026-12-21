@@ -4,7 +4,7 @@ description: "Learn how to create viral Roblox-style story shorts for free using
 date: 2026-12-14
 youtubeId: ZTkbASvuFBE
 youtubeTitle: "How to Make VIRAL Roblox \"HUSS HERO\" Style Shorts for FREE (MASTER PROMPT)"
-category: Tutorial
+category: 3D Animation
 seoTitle: "Roblox AI Shorts Tutorial: Free Master Prompt Guide"
 autoImported: true
 promptDocId: 16TTUFaSftUDeojrVcrCi4P67VINwzoM15x6FyI5byVA

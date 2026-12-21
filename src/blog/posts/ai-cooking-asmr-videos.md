@@ -4,7 +4,7 @@ description: "Learn how to make hands-only AI cooking ASMR shorts using a free m
 date: 2026-11-25
 youtubeId: Mr3U_Zs8FI0
 youtubeTitle: "How to Make VIRAL AI Cooking ASMR Videos with 1 Master Prompt (FREE)"
-category: Tutorial
+category: ASMR
 seoTitle: "AI Cooking ASMR Videos with a Free Master Prompt"
 autoImported: true
 promptDocId: 1e7MACQJnhwnpCbQZhVbW4PCJBEKOK4Ksn9Bnjt6-9-k
