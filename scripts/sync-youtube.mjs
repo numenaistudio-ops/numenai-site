@@ -58,6 +58,7 @@ const guessCategory = (t) => {
   if (/\bads?\b|ugc|product/.test(t)) return "Ads";
   if (/music video|song/.test(t)) return "Music Video";
   if (/drama|family video/.test(t)) return "Drama";
+  if (/\banime\b/.test(t)) return "Anime";
   if (/cartoon/.test(t)) return "Cartoon";
   if (/\b3d\b|roblox|anim/.test(t)) return "3D Animation";
   return "Tutorial";

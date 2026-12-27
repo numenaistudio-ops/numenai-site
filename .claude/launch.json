@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "aiiftistudios",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/naumaniftikhar/Documents/aiiftistudios-site && PATH=/opt/homebrew/bin:$PATH npx eleventy --serve --port=8081"
+      ],
+      "port": 8081
+    }
+  ]
+}

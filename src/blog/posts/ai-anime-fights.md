@@ -4,7 +4,7 @@ description: "Learn how to make AI anime fight scenes for free using Claude, Goo
 date: 2026-12-27
 youtubeId: WZuoUl2mu0I
 youtubeTitle: "How to Make AI Anime Fights for FREE (Google Flow + 1 Master Prompt)"
-category: 3D Animation
+category: Anime
 seoTitle: "AI Anime Fight Videos: Create for Free with One Prompt"
 autoImported: true
 promptDocId: 1Hzw5Yaz4pfFHHkzuE-mshDDqI24TiMCEfh3fHcOu-nA
