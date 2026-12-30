@@ -60,7 +60,7 @@ const guessCategory = (t) => {
   if (/drama|family video/.test(t)) return "Drama";
   if (/\banime\b/.test(t)) return "Anime";
   if (/cartoon/.test(t)) return "Cartoon";
-  if (/\b3d\b|roblox|anim/.test(t)) return "3D Animation";
+  if (/\b3d\b|roblox|clay|anim/.test(t)) return "3D Animation";
   return "Tutorial";
 };
 const slugify = (t) =>

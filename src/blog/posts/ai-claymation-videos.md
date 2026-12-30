@@ -4,7 +4,7 @@ description: "Get this master prompt for FREE on my website:"
 date: 2026-12-30
 youtubeId: hDYg-nOtg8A
 youtubeTitle: "How to Make VIRAL AI Claymation Videos for FREE (1 Master Prompt)"
-category: Tutorial
+category: 3D Animation
 autoImported: true
 promptDocId: 1YpbLVKZocXUrT7i_vxm6ncit7Ggf00s9z5l2l-PFjOY
 articleSource: description
