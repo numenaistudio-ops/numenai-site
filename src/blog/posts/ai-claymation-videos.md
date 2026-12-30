@@ -1,16 +1,27 @@
 ---
 title: "How to Make VIRAL AI Claymation Videos for FREE (1 Master Prompt)"
-description: "Get this master prompt for FREE on my website:"
+description: "Learn how to make viral AI claymation story videos for free with one master prompt, Claude, ElevenLabs and Google Flow, from script to final edit."
 date: 2026-12-30
 youtubeId: hDYg-nOtg8A
 youtubeTitle: "How to Make VIRAL AI Claymation Videos for FREE (1 Master Prompt)"
 category: 3D Animation
+seoTitle: "AI Claymation Videos for Free: Master Prompt Guide"
+articleLocked: true
 autoImported: true
 promptDocId: 1YpbLVKZocXUrT7i_vxm6ncit7Ggf00s9z5l2l-PFjOY
-articleSource: description
-articleHash: 9bb9974e2788
+articleSource: manual
 promptDocx: /assets/prompts/ai-claymation-videos.docx
 promptPdf: /assets/prompts/ai-claymation-videos.pdf
+tools:
+  - name: "Claude"
+    url: https://claude.ai
+    note: "Planning, timing & edit"
+  - name: "ElevenLabs"
+    url: https://elevenlabs.io
+    note: "Voiceover"
+  - name: "Google Flow"
+    url: https://labs.google/flow
+    note: "Images, clips & music"
 prompt: |-
   Master prompt: claymation wisdom stories (Clayrified style)
   30 Dec 2026 · NumenAI Studio
@@ -335,47 +346,100 @@ prompt: |-
   * Tenali Raman and the Thieves (Indian): he tricks the thieves into digging his whole dry garden for “buried treasure”.
   *
 ---
+Claymation story videos are one of the fastest-growing AI niches on YouTube Shorts and Reels right now. Everything on screen looks hand-made from clay: the characters, the props, even the palace walls. Pair that look with a short wisdom story and a calm narrator, and viewers watch to the end and fill the comments.
 
-Get this master prompt for FREE on my website: <https://numenaistudio.com/blog/>
+In this guide you will make your own clay-style animated story from start to finish using free tools. Claude plans the story and times every shot, ElevenLabs reads the narration, and Google Flow creates the clay characters, the scene images, a few animated clips and the background music. At the end, Claude can even put the final video together for you.
 
-Learn how to make viral AI claymation videos for free with one master prompt, Claude and Google Flow. No clay, no camera and no animation skills needed.
+## What you'll make
 
-In this AI claymation tutorial, I show the full process behind clay-style moral story videos, like the Clayrified page that has 111K followers and started on October 30, 2026. You will see how I made "The King's Scratched Diamond" from start to finish: the story, the voiceover, the clay characters, 28 first frame images, the animated clips, the music and the final edit.
+* A vertical 9:16 claymation story of about 45 to 75 seconds, built around one classic folktale or parable.
+* Consistent clay characters, props and locations that look the same in every shot.
+* Around 25 to 30 shots, mostly still images with a cut every couple of seconds, plus a few animated clips for the big moments.
+* A calm narrator, yellow captions, gentle background music and a short modern life lesson at the end.
 
-- WHAT YOU WILL LEARN
-- How to plan a clay story and script with one free master prompt
-- How to time every shot to your ElevenLabs voiceover
-- How to keep the same clay characters in Google Flow with Agent Mode
-- How to animate the key clips with Omni 1.2 Flash
-- How to let Claude edit the final video with captions and music
+## What you need
 
-## Tools used
+* Claude: Runs the master prompt, plans the story, writes the voiceover script, times every shot to your voiceover and can edit the final video.
+* ElevenLabs: Turns the script into the narration (text to speech) and creates the subtitle file (speech to text). You can also record your own voice.
+* Google Flow: Creates the clay images with Nano Banana 3, animates the key clips with Omni 1.2 Flash and makes the music with Flow Music. Agent mode creates many images in one go.
+* CapCut (optional): For editing by hand if you prefer not to let Claude assemble the video.
 
-Free master prompt: <https://numenaistudio.com/blog/>
-Claude: <https://claude.ai>
-Google Flow: <https://labs.google/flow>
-ElevenLabs: <https://elevenlabs.io>
+## Step-by-step
 
-Video clips and music use Google Flow credits. Free limits can change.
+### Step 1: Paste the master prompt into Claude and answer the setup questions
 
-Which style should I cover next? Tell me in the comments.
+Copy the master prompt from the box above and paste it into a new Claude chat. ChatGPT or another chatbot works too, but the workflow was built and tested with Claude.
 
-Subscribe for free AI video master prompts: <https://www.youtube.com/@NumenAIStudio?sub_confirmation=1>
+Claude starts with Phase 0 and asks a few setup questions in one message: the video length (for example 45 to 60 seconds), which story to tell, the narrator's voice, the language for the voiceover and captions, how the video should end, and whether you want to use Google Flow's Agent mode. For the story you can pick one of the five ideas Claude suggests, ask it for five fresh ideas, or bring your own. If you are unsure about an option, simply let Claude choose.
 
-## Chapters
+### Step 2: Approve the story and the voiceover script
 
-- **0:00** Viral AI Claymation Videos (Clayrified Style)
-- **1:31** Free Master Prompt in Claude
-- **1:55** Phase 0: Video Settings
-- **3:44** Phase 1: Story and Script
-- **4:07** Phase 2: AI Voiceover with ElevenLabs
-- **5:33** Making the Subtitle File
-- **5:56** Timing Every Shot to the Voiceover
-- **6:40** Phase 3: Clay Characters in Google Flow Agent Mode
-- **8:02** Checking and Fixing Images with Claude
-- **9:33** Phase 4: Making 28 First Frame Images
-- **10:59** Phase 5: Animating Clips with Omni 1.2 Flash
-- **12:58** Phase 6: Background Music with Flow Music
-- **13:57** Auto Editing the Video with Claude
-- **14:41** Final Result: The King's Scratched Diamond
-- **15:39** Make a New Clay Story Every Day
+In Phase 1, Claude locks your choices and writes the story and the full voiceover script, sized to your chosen length. The demo story in the video, a king whose perfect diamond gets a deep scratch, comes out at about 58 seconds and 145 words.
+
+Read it through. If you want anything changed, a line, the ending or the tone, just ask Claude. When you are happy, type next (or "approve, move to phase two").
+
+### Step 3: Create the voiceover and subtitles in ElevenLabs
+
+This is a voiceover-first workflow: everything you create later is timed to this one audio file, so nothing goes to waste.
+
+Copy the script from Claude, open ElevenLabs, go to Text to Speech and paste it in. ElevenLabs suggests voices that suit your text. A calm, warm storyteller voice works best for these stories. Preview a few and pick one, then try to keep the same voice on every video, because the narrator's voice becomes part of your channel's identity. Generate the speech and download it.
+
+Next, open Speech to Text, upload your narration and export it as a subtitle (SRT) file. Give both files, the voiceover and the subtitles, back to Claude.
+
+### Step 4: Get your timed shot list
+
+Claude now builds a timed shot list around the exact timing of your voiceover. In the demo it planned about 28 shots: mostly still images, with a few moving clips saved for the most important moments. Check the table and type next.
+
+### Step 5: Create the clay characters, props and locations
+
+In Phase 3 you create the reference images: the characters, the important props and the places. Claude gives you one prompt for the whole set if you chose Agent mode.
+
+In Google Flow, start a new project and turn on Agent mode. Check the image settings (Nano Banana 3, 9:16, one image per prompt, 1K resolution is fine), paste the prompt and press enter. Flow creates all the reference images in one go, each with that soft, hand-made clay texture.
+
+Then copy the images back into Claude and ask it to review them. Claude spots anything that breaks the look. In the demo it flagged the diamond, which looked more like a blue stone or a bar of soap. Claude wrote a fixed prompt, and after one quick edit in Flow the gem looked right. This review step keeps your characters consistent for the rest of the video.
+
+### Step 6: Create the shot images in batches
+
+In Phase 4 you create one still image for every shot, in voiceover order. With Agent mode, Claude gives you the shots in batches of up to 14: paste the batch into Flow, attach your character, prop and location images as references, and Flow creates all 14 shots at once. Type next for the second batch and repeat until every shot is done.
+
+### Step 7: Animate the key moments with Omni
+
+You don't need to animate every shot. In Phase 5, Claude picks just a few big moments to turn into video clips, four in the demo. Send Claude the images for those shots first. It checks how they look and adjusts the clip prompts to match, which makes the animation much better.
+
+In Flow, turn Agent mode off, switch to video (9:16), set the clip length, paste a clip prompt, attach the matching shot image as the starting frame and generate. Repeat for each clip, then download all your clips and images into one folder.
+
+### Step 8: Add music, captions and edit the video
+
+For Phase 6, Claude gives you a music prompt. Open Flow Music, paste it into Producer mode and choose the track you like best. Gentle, warm folk-style storytelling music fits these videos well. Download it into the same folder.
+
+Claude also gives you a full CapCut plan if you want to edit by hand, plus a publishing pack with titles and captions. Or let Claude do the edit: drag the whole folder into Claude and ask it to put everything together precisely to the voiceover. After a few minutes you get the finished video with captions, music and an end card.
+
+## Tips for better results
+
+* **Always make the voiceover first.** Timing every shot to the narration is what makes the video feel smooth and professional.
+* **Pick one narrator voice and keep it.** Regular viewers start to recognise your channel by its voice.
+* **Let Claude review your images.** Sending images back for a check catches wrong props and drifting characters before they spoil a whole batch.
+* **Animate only the big moments.** A few strong clips with quick cuts between still images look great and save a lot of credits.
+* **Make one story a day.** The same master prompt works for every new folktale or parable, so you can build a daily series quickly.
+
+## FAQ
+
+### Do I need to pay for any of these tools?
+
+No. The whole workflow is designed around free tools and free plans: Claude, ElevenLabs and Google Flow, including Flow Music.
+
+### Can I use my own voice instead of ElevenLabs?
+
+Yes. Record the script yourself, create the subtitle file and give both to Claude. Everything else stays the same.
+
+### Can I make the videos in another language?
+
+Yes. Choose your language in the setup questions, and Claude writes the script and captions in it. Use a matching narrator voice in ElevenLabs.
+
+### Do I have to use Agent mode in Google Flow?
+
+No, but it is much faster. Without it, you paste and create each image one by one, which works fine but takes longer.
+
+### Which stories work best?
+
+Short classic folktales, parables and riddle stories with a clear twist and a hopeful lesson. Claude always retells them in its own words and mentions where the story comes from.
