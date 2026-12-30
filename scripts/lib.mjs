@@ -54,7 +54,7 @@ const decode = (s) =>
 const tag = (xml, name) => { const m = xml.match(new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`)); return m ? decode(m[1]) : ""; };
 export async function getFeed() {
   // YouTube caches the feed for up to 15 minutes; a unique "_" value asks for a fresh copy so new uploads show up at once
-  const res = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${site.youtubeChannelId}&_=${Date.now()}`, { cache: "no-store" });
+  const res = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${site.youtubeChannelId}&_=${Date.now()}`, { cache: "no-store", signal: AbortSignal.timeout(30000) });
   if (!res.ok) throw new Error(`YouTube feed request failed: HTTP ${res.status}`);
   const xml = await res.text();
   return xml.split("<entry>").slice(1).map((e) => ({
@@ -82,7 +82,7 @@ export function loadPosts() {
 // Returns [{ id, name }] for every Google Doc in the folder (sub-folders are ignored).
 export async function getFolderDocs(folderId = site.promptsFolderId) {
   if (!folderId) return [];
-  const res = await fetch(`https://drive.google.com/embeddedfolderview?id=${folderId}`, { redirect: "follow" });
+  const res = await fetch(`https://drive.google.com/embeddedfolderview?id=${folderId}`, { redirect: "follow", signal: AbortSignal.timeout(30000) });
   if (!res.ok) throw new Error(`Prompt folder could not be read (HTTP ${res.status}). Is it shared as "Anyone with the link"?`);
   const html = await res.text();
   const docs = [];

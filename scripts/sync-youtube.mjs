@@ -26,7 +26,7 @@ import { updateArticles } from "./write-articles.mjs";
 const DRY = process.argv.includes("--dry-run");
 
 async function getDocText(docId) {
-  const res = await fetch(`https://docs.google.com/document/d/${docId}/export?format=txt`, { redirect: "follow" });
+  const res = await fetch(`https://docs.google.com/document/d/${docId}/export?format=txt`, { redirect: "follow", signal: AbortSignal.timeout(30000) });
   const type = res.headers.get("content-type") || "";
   if (!res.ok || !type.startsWith("text/plain")) throw new Error(`Doc ${docId} is not public (HTTP ${res.status}, ${type})`);
   return (await res.text()).replace(/^﻿/, "").replace(/\r\n?/g, "\n").replace(/\n{3,}/g, "\n\n").trim();
@@ -39,7 +39,7 @@ async function saveFormattedFiles(docId, slug) {
   fs.mkdirSync(FILES, { recursive: true });
   const saved = {};
   for (const [ext, type] of Object.entries(FORMATS)) {
-    const res = await fetch(`https://docs.google.com/document/d/${docId}/export?format=${ext}`, { redirect: "follow" });
+    const res = await fetch(`https://docs.google.com/document/d/${docId}/export?format=${ext}`, { redirect: "follow", signal: AbortSignal.timeout(30000) });
     if (!res.ok || !(res.headers.get("content-type") || "").startsWith(type)) throw new Error(`Could not export Doc ${docId} as ${ext}`);
     if (!DRY) fs.writeFileSync(path.join(FILES, `${slug}.${ext}`), Buffer.from(await res.arrayBuffer()));
     saved[ext] = `/assets/prompts/${slug}.${ext}`;

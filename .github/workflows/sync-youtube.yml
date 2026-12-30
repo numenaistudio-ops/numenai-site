@@ -7,9 +7,14 @@ on:
   workflow_dispatch: {}
 permissions:
   contents: write
+# Only one sync at a time; a stuck run never blocks the next one for hours
+concurrency:
+  group: sync-youtube
+  cancel-in-progress: true
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

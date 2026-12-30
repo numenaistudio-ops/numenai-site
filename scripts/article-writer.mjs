@@ -44,11 +44,14 @@ async function askGemini({ title, description, prompt }) {
     `MASTER PROMPT (for context only, do not paste it):\n${prompt || "(none)"}`;
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
-      const res = await ai.models.generateContent({
-        model: MODEL,
-        contents,
-        config: { systemInstruction: SYSTEM, responseMimeType: "application/json", responseJsonSchema: SCHEMA },
-      });
+      const res = await Promise.race([
+        ai.models.generateContent({
+          model: MODEL,
+          contents,
+          config: { systemInstruction: SYSTEM, responseMimeType: "application/json", responseJsonSchema: SCHEMA },
+        }),
+        new Promise((_, reject) => setTimeout(() => reject(Object.assign(new Error("Gemini took longer than 2 minutes"), { status: 504 })), 120000).unref()),
+      ]);
       const data = JSON.parse(res.text || "{}");
       const words = String(data.article || "").split(/\s+/).filter(Boolean).length;
       if (words < 300) throw new Error(`article too short (${words} words)`);
